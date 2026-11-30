@@ -9,19 +9,6 @@
 <title>WEB/WORKS — Websites that work.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-.whatsapp-float {
-position: fixed;
-right: 18px;
-bottom: 18px;
-z-index: 9999;
-background: #237b54;
-color: white;
-padding: 15px 20px;
-border-radius: 50px;
-font-weight: bold;
-font-size: 13px;
-box-shadow: 0 5px 20px #0004;
-}
 <style>
 :root{--paper:#f5f1e9;--white:#fffdf9;--ink:#24231f;--muted:#77736b;--gold:#a9824d;--line:#ded8cc;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
 *{box-sizing:border-box}
@@ -130,6 +117,27 @@ section{padding:95px 0}
 footer{padding:25px 0;background:#1d1c19;color:#aaa397;font-size:10px;letter-spacing:.08em}
 .footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 .footer-brand{color:#f4eee4;font-weight:700;letter-spacing:.16em}
+
+/* Floating WhatsApp contact button */
+.whatsapp-float{
+position:fixed;
+right:18px;
+bottom:18px;
+z-index:9999;
+background:#237b54;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+font-weight:bold;
+font-size:13px;
+box-shadow:0 5px 20px #0004;
+transition:background .2s,transform .2s;
+}
+.whatsapp-float:hover{
+background:#195f40;
+transform:translateY(-3px);
+}
+
 @media(max-width:800px){
 .wrap{width:min(100% - 36px,620px)}
 header{height:70px}
@@ -178,12 +186,6 @@ section{padding:70px 0}
 .section-head{margin-bottom:30px}
 }
 </style>
-<a class="whatsapp-float"
-href="https://wa.me/9613409717"
-target="_blank"
-rel="noopener">
-WHATSAPP US ↗
-</a>
 </head>
 <body>
 <header>
@@ -317,6 +319,15 @@ WHATSAPP US ↗
 </section>
 </main>
 <footer><div class="wrap footer-inner"><div class="footer-brand">WEB/WORKS</div><div>Thoughtful websites for businesses everywhere.</div><div>© <span id="year"></span> WEB/WORKS</div></div></footer>
+
+<!-- Floating WhatsApp button -->
+<a class="whatsapp-float"
+href="https://wa.me/9613409717"
+target="_blank"
+rel="noopener">
+WHATSAPP US ↗
+</a>
+
 <script>
 const menu=document.getElementById('menu');
 const links=document.getElementById('navlinks');
