@@ -137,7 +137,112 @@ transition:background .2s,transform .2s;
 background:#195f40;
 transform:translateY(-3px);
 }
+/* PREMIUM INDUSTRY CONCEPT SHOWCASE */
+.concept-showcase {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+}
 
+.concept-feature {
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+
+.concept-preview {
+  position: relative;
+  height: 390px;
+  overflow: hidden;
+  background: #292721;
+  color: white;
+}
+
+.concept-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  opacity: 0.72;
+  transition: transform 0.6s ease;
+}
+
+.concept-feature:hover .concept-preview img {
+  transform: scale(1.05);
+}
+
+.preview-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 28px;
+  background: linear-gradient(90deg, rgba(20,19,16,.65), rgba(20,19,16,.08));
+}
+
+.preview-overlay span {
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.preview-overlay h3 {
+  font-family: var(--serif);
+  font-size: clamp(27px, 3vw, 39px);
+  line-height: 1.12;
+  font-weight: 400;
+  margin: 0 0 18px;
+  color: #fff;
+}
+
+.preview-overlay p {
+  font-size: 9px;
+  letter-spacing: 2px;
+  margin: 0 0 25px;
+  color: #eee6d9;
+}
+
+.preview-overlay small {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 7px;
+}
+
+.concept-info {
+  padding: 22px;
+}
+
+.concept-info h3 {
+  margin-bottom: 10px;
+}
+
+.concept-info p {
+  line-height: 1.7;
+}
+
+.concept-label {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--gold);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+@media(max-width:800px) {
+  .concept-showcase {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .concept-preview {
+    height: 360px;
+  }
+                   }
 @media(max-width:800px){
 .wrap{width:min(100% - 36px,620px)}
 header{height:70px}
@@ -236,18 +341,59 @@ section{padding:70px 0}
 <p>These are illustrative design concepts showing how a website can be tailored to different industries—not client projects or completed commissions.</p>
 </div>
 <div class="concepts">
-<article class="concept">
-<div class="concept-art restaurant"><div class="mini-site"><div class="mini-brand">THE GATHERING TABLE</div><div><div class="mini-title">Good food.<br>Good company.</div><div class="mini-line"></div></div><div class="mini-block"></div></div></div>
-<div class="concept-info"><h3>Hospitality & restaurants</h3><p>Menus, atmosphere, location and reservations—beautifully brought together.</p></div>
-</article>
-<article class="concept">
-<div class="concept-art clinic"><div class="mini-site"><div class="mini-brand">CLINIC / CARE</div><div><div class="mini-title">Care that puts you first.</div><div class="mini-line"></div></div><div class="mini-block"></div></div></div>
-<div class="concept-info"><h3>Clinics & professional services</h3><p>Clear services, confident presentation and simple ways for patients or clients to reach you.</p></div>
-</article>
-<article class="concept">
-<div class="concept-art build"><div class="mini-site"><div class="mini-brand">FORM & FOUNDATION</div><div><div class="mini-title">Built with purpose.</div><div class="mini-line"></div></div><div class="mini-block"></div></div></div>
-<div class="concept-info"><h3>Construction & property</h3><p>Project showcases and company profiles that communicate quality and credibility.</p></div>
-</article>
+<div class="concepts concept-showcase">
+
+  <article class="concept concept-feature">
+    <div class="concept-preview restaurant-preview">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=85" alt="Restaurant dining experience">
+      <div class="preview-overlay">
+        <span>OLIVA</span>
+        <h3>A taste worth<br>remembering.</h3>
+        <p>ITALIAN DINING · BEIRUT</p>
+        <small>EXPLORE OUR MENU</small>
+      </div>
+    </div>
+    <div class="concept-info">
+      <h3>Hospitality & restaurants</h3>
+      <p>Atmosphere, menus and reservations presented through an elegant restaurant experience.</p>
+      <span class="concept-label">ILLUSTRATIVE CONCEPT</span>
+    </div>
+  </article>
+
+  <article class="concept concept-feature">
+    <div class="concept-preview clinic-preview">
+      <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=85" alt="Modern clinic interior">
+      <div class="preview-overlay">
+        <span>ATELIER HEALTH</span>
+        <h3>Care with<br>confidence.</h3>
+        <p>EXPERTISE · TRUST · WELLNESS</p>
+        <small>DISCOVER OUR SERVICES</small>
+      </div>
+    </div>
+    <div class="concept-info">
+      <h3>Clinics & professional services</h3>
+      <p>A polished digital presence that communicates expertise, trust and easy appointment enquiries.</p>
+      <span class="concept-label">ILLUSTRATIVE CONCEPT</span>
+    </div>
+  </article>
+
+  <article class="concept concept-feature">
+    <div class="concept-preview property-preview">
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85" alt="Contemporary architectural property">
+      <div class="preview-overlay">
+        <span>FORM / FOUND</span>
+        <h3>Spaces that<br>inspire.</h3>
+        <p>ARCHITECTURE · PROPERTY</p>
+        <small>VIEW OUR PROJECTS</small>
+      </div>
+    </div>
+    <div class="concept-info">
+      <h3>Construction & property</h3>
+      <p>Projects, developments and property portfolios showcased with clarity and sophistication.</p>
+      <span class="concept-label">ILLUSTRATIVE CONCEPT</span>
+    </div>
+  </article>
+
 </div>
 <p class="disclaimer">Concept visuals are original examples for presentation purposes only.</p>
 </div>
