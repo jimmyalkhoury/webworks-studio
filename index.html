@@ -1,435 +1,303 @@
-
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f5f1e9">
-<meta name="description" content="Modern, mobile-friendly websites for businesses around the world.">
-<title>WEB/WORKS — Websites that work.</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#191918">
+<meta name="description" content="WEB/WORKS Studio builds mobile-first business websites, landing pages and redesigns. Explore concepts for restaurants, clinics and property businesses.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WEB/WORKS Studio">
+<meta property="og:title" content="WEB/WORKS Studio | Web Design for Businesses">
+<meta property="og:description" content="Independent web design studio for business websites, landing pages and redesigns.">
+<title>WEB/WORKS Studio | Web Design for Businesses</title>
+<script>document.documentElement.classList.add('js');</script>
 <style>
-:root{--paper:#f5f1e9;--white:#fffdf9;--ink:#24231f;--muted:#77736b;--gold:#a9824d;--line:#ded8cc;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.6}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
-.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700}
-.serif{font-family:var(--serif);font-weight:500;letter-spacing:-.035em}
-header{height:82px;display:flex;align-items:center;border-bottom:1px solid #24231f18}
-.nav{display:flex;align-items:center;justify-content:space-between}
-.brand{font-size:19px;letter-spacing:.17em;font-weight:700}
-.brand span{color:var(--gold)}
-.navlinks{display:flex;gap:34px;align-items:center;font-size:13px;color:#5f5b54}
-.navlinks a:hover{color:var(--gold)}
-.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:white;padding:14px 21px;font-size:12px;letter-spacing:.04em;font-weight:600;border:1px solid var(--ink);transition:.2s}
-.nav-cta:hover,.btn:hover{background:var(--gold);border-color:var(--gold)}
-.menu{display:none;background:none;border:0;font-size:25px;color:var(--ink)}
-.hero{padding:88px 0 82px;display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center;min-height:590px}
-.hero h1{font:500 clamp(48px,6vw,76px)/1.04 var(--serif);letter-spacing:-.055em;margin:19px 0 24px;max-width:650px}
-.hero h1 em{color:var(--gold);font-style:normal}
-.hero-copy{font-size:16px;line-height:1.85;color:var(--muted);max-width:490px;margin:0 0 30px}
-.actions{display:flex;gap:13px;align-items:center;flex-wrap:wrap}
-.btn-light{background:transparent;color:var(--ink);border:1px solid #bdb5a8}
-.btn-light:hover{color:white}
-.micro{margin-top:22px;font-size:11px;color:#8a857b;letter-spacing:.06em}
-.visual{position:relative;padding:20px 0 20px 20px}
-.visual:before{content:"";position:absolute;inset:0 0 0 12%;background:#e8e0d2}
-.browser{position:relative;background:#fffdf9;box-shadow:0 24px 65px #40372820;transform:rotate(1deg);padding:14px}
-.browserbar{height:25px;border-bottom:1px solid #eee8dd;display:flex;gap:5px}
-.dot{width:6px;height:6px;border-radius:50%;background:#c9c1b4}
-.screen{padding:28px 23px 22px;min-height:325px;background:#f8f5ef}
-.screen-top{display:flex;justify-content:space-between;font-size:8px;letter-spacing:.16em;font-weight:700}
-.screen-hero{margin-top:39px;display:grid;grid-template-columns:1fr .8fr;gap:14px;align-items:center}
-.screen h3{font:500 30px/1.05 var(--serif);margin:0 0 12px}
-.screen p{font-size:8px;color:#777;margin:0 0 15px}
-.screen-btn{background:#292821;color:white;padding:8px 12px;font-size:7px;display:inline-block}
-.screen-art{height:170px;background:linear-gradient(145deg,#d8c8ad,#a78c69 55%,#655847);position:relative;overflow:hidden}
-.screen-art:before{content:"";position:absolute;width:115px;height:145px;border-radius:70px 70px 5px 5px;background:#f0e7d8;left:25px;top:40px;transform:rotate(-13deg)}
-.screen-art:after{content:"";position:absolute;width:90px;height:90px;border-radius:50%;background:#8c755a;right:-15px;top:18px}
-.screen-foot{display:flex;gap:8px;margin-top:18px}
-.screen-foot i{height:35px;flex:1;background:#e9e2d7}
-.float-note{position:absolute;bottom:0;left:-12px;background:white;padding:14px 18px;box-shadow:0 12px 30px #40372818;font-size:10px;letter-spacing:.06em}
-.float-note strong{display:block;font:500 20px var(--serif);letter-spacing:0}
-.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:23px 0}
-.trust-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
-.trust-item{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#716c62}
-.trust-item b{color:var(--gold);margin-right:9px}
-section{padding:95px 0}
-.section-head{max-width:650px;margin-bottom:42px}
-.section-head h2{font:500 clamp(37px,4.5vw,54px)/1.1 var(--serif);letter-spacing:-.04em;margin:13px 0}
-.section-head p{color:var(--muted);font-size:14px;max-width:530px}
-.work{background:var(--white)}
-.concepts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.concept{border:1px solid var(--line);background:#fff}
-.concept-art{height:215px;padding:18px;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.restaurant{background:#e8ddd0}.clinic{background:#dce6e1}.build{background:#e7e2d8}
-.mini-site{width:78%;height:170px;background:#fffdf8;box-shadow:0 12px 25px #2b251a20;padding:14px;display:flex;flex-direction:column;justify-content:space-between}
-.mini-brand{font-size:7px;letter-spacing:.18em;font-weight:700}
-.mini-title{font:500 23px/1.05 var(--serif);max-width:145px}
-.mini-line{height:4px;width:60%;background:#ded7ca}
-.mini-block{height:53px;background:linear-gradient(120deg,#b49a7b,#e6d7c4)}
-.clinic .mini-block{background:linear-gradient(120deg,#9ab7a9,#d9e5df)}
-.build .mini-block{background:linear-gradient(120deg,#827c70,#c7c0b3)}
-.concept-info{padding:19px 20px 21px}
-.concept-info h3{font:500 22px var(--serif);margin:0 0 5px}
-.concept-info p{font-size:12px;color:var(--muted);margin:0}
-.disclaimer{font-size:11px;color:#8a857b;margin-top:18px}
-.services{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
-.service{background:var(--paper);padding:28px 25px;min-height:205px}
-.number{font-size:11px;color:var(--gold);letter-spacing:.15em}
-.service h3{font:500 23px var(--serif);margin:24px 0 8px}
-.service p{font-size:12px;color:var(--muted);margin:0;line-height:1.75}
-.process{background:#eae4d9}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-.step{border-top:1px solid #c7bdad;padding-top:18px}
-.step-no{font:500 34px var(--serif);color:var(--gold)}
-.step h3{font:500 21px var(--serif);margin:9px 0}
-.step p{font-size:12px;color:var(--muted);margin:0}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
-.split h2{font:500 clamp(38px,4.5vw,55px)/1.1 var(--serif);letter-spacing:-.04em;margin:13px 0 20px}
-.split p{font-size:14px;color:var(--muted)}
-.principles{border-top:1px solid var(--line)}
-.principle{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--line);font-size:13px}
-.principle span:last-child{color:var(--gold)}
-.terms{background:var(--white)}
-.terms-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.term{padding:25px;border:1px solid var(--line)}
-.term h3{font:500 21px var(--serif);margin:0 0 8px}
-.term p{font-size:12px;color:var(--muted);margin:0}
-.contact{background:var(--ink);color:#f7f2e9}
-.contact .eyebrow{color:#c6a477}
-.contact-grid{display:grid;grid-template-columns:1fr .9fr;gap:75px;align-items:start}
-.contact h2{font:500 clamp(42px,5vw,62px)/1.06 var(--serif);letter-spacing:-.04em;margin:15px 0 20px}
-.contact-copy{color:#c0bbb1;font-size:14px;max-width:440px}
-.contact-card{background:#302f29;padding:27px}
-.field{margin-bottom:15px}
-.field label{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#c9c1b4;margin-bottom:7px}
-.field input,.field select,.field textarea{width:100%;padding:12px;background:#24231f;border:1px solid #555148;color:white;font:13px var(--sans);border-radius:0}
-.field textarea{min-height:90px;resize:vertical}
-.contact-card .btn{width:100%;cursor:pointer;background:#b18c5c;border-color:#b18c5c}
-.contact-card .btn:hover{background:#c09c6d}
-.form-note{font-size:10px;color:#aaa397;margin:11px 0 0}
-.direct{margin-top:25px;font-size:13px;color:#d4cfc5}
-.direct a{color:#d5b17e;text-decoration:underline;text-underline-offset:4px}
-footer{padding:25px 0;background:#1d1c19;color:#aaa397;font-size:10px;letter-spacing:.08em}
-.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-.footer-brand{color:#f4eee4;font-weight:700;letter-spacing:.16em}
-
-/* Floating WhatsApp contact button */
-.whatsapp-float{
-position:fixed;
-right:18px;
-bottom:18px;
-z-index:9999;
-background:#237b54;
-color:white;
-padding:15px 20px;
-border-radius:50px;
-font-weight:bold;
-font-size:13px;
-box-shadow:0 5px 20px #0004;
-transition:background .2s,transform .2s;
-}
-.whatsapp-float:hover{
-background:#195f40;
-transform:translateY(-3px);
-}
-/* PREMIUM INDUSTRY CONCEPT SHOWCASE */
-.concept-showcase {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
-  align-items: start;
+:root {
+  color-scheme: dark;
+  --canvas: #191918;
+  --surface: #212120;
+  --raised: #282826;
+  --ink: #f2eee7;
+  --muted: #bdb7ad;
+  --gold: #ddbc8a;
+  --line: #42403b;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
-.concept-feature {
-  overflow: hidden;
-  background: var(--white);
-  border: 1px solid var(--line);
-  border-radius: 4px;
-}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--canvas); color: var(--ink); font-family: var(--sans); line-height: 1.65; }
+a { color: inherit; text-decoration: none; }
+p, h1, h2, h3 { margin: 0; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
+h1, h2 { text-wrap: balance; overflow-wrap: break-word; }
+em { color: var(--gold); }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+[hidden] { display: none !important; }
 
+.wrap { width: min(76rem, calc(100% - clamp(2rem, 8vw, 7rem))); margin-inline: auto; }
+.eyebrow { color: var(--gold); font-size: .8125rem; font-weight: 650; letter-spacing: .14em; text-transform: uppercase; }
+.skip-link { position: absolute; z-index: 3; top: .75rem; left: 1rem; padding: .75rem 1rem; background: var(--ink); color: var(--canvas); }
+.skip-link:not(:focus) { clip-path: inset(50%); }
+
+header { border-bottom: 1px solid var(--line); }
+.nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .75rem 1.25rem; min-height: 5rem; padding-block: .75rem; }
+.brand { font-size: 1.125rem; letter-spacing: .17em; font-weight: 750; }
+.brand span { color: var(--gold); }
+.navlinks { display: flex; align-items: center; gap: clamp(1rem, 2.5vw, 2rem); color: var(--muted); font-size: .9375rem; }
+.navlinks a:hover, .direct a:hover { color: var(--ink); }
+.menu, .nav-cta, .btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 2.875rem;
+  padding: .7rem 1.1rem; border: 1px solid var(--gold); background: var(--gold);
+  color: var(--canvas); font: 650 .875rem/1.4 var(--sans); text-align: center; cursor: pointer;
+  transition: background-color .2s, border-color .2s, color .2s;
+}
+.nav-cta:hover, .btn:hover { background: #efd3a9; border-color: #efd3a9; }
+.menu, .btn-light, .nav-cta { color: var(--ink); border-color: var(--line); background: transparent; }
+.menu:hover, .btn-light:hover, .nav-cta:hover { color: var(--ink); border-color: var(--gold); background: var(--raised); }
+.menu { display: none; }
+
+.hero { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; padding-block: clamp(4rem, 9vw, 8rem); }
+.hero h1 { font-size: clamp(2.65rem, 5.6vw, 5rem); line-height: 1.03; letter-spacing: -.055em; margin-block: 1.125rem 1.5rem; }
+.hero-copy { max-width: 31rem; color: var(--muted); font-size: 1.0625rem; margin-bottom: 1.75rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.visual { min-width: 0; padding: clamp(.65rem, 2vw, 1.2rem); background: var(--surface); border: 1px solid var(--line); }
+.browser { border: 1px solid #59554d; box-shadow: 0 1.25rem 3rem #0004; }
+.browserbar { display: flex; align-items: center; gap: .4rem; min-height: 2rem; padding-inline: .75rem; background: var(--raised); }
+.dot { inline-size: .375rem; block-size: .375rem; border-radius: 50%; background: #968978; }
+.screen { padding: clamp(.9rem, 2.5vw, 1.75rem); color: #2c2720; background: #e6d9c4; }
+.screen-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem; padding-bottom: .75rem; border-bottom: 1px solid #2c27204d; font-size: .6875rem; letter-spacing: .12em; font-weight: 750; }
+.screen-hero { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(.6rem, 2vw, 1.5rem); align-items: center; margin-block: 1.35rem .75rem; }
+.screen-title { font: 400 clamp(1.25rem, 3vw, 2.35rem)/1.07 var(--serif); letter-spacing: -.045em; }
+.screen-art { min-height: 7.5rem; aspect-ratio: 4 / 5; background: radial-gradient(ellipse at 73% 37%, #e1bc87 0 19%, transparent 19.5%), linear-gradient(150deg, #7d684c 5%, #9a704a 52%, #45372a 100%); border-radius: 48% 48% 0 0; }
+
+.trust { border-block: 1px solid var(--line); padding-block: 1.125rem; }
+.trust-inner { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .85rem 1rem; }
+.trust-item { color: var(--muted); font-size: .875rem; }
+.trust-item b { color: var(--gold); margin-right: .35rem; }
+
+section { padding-block: clamp(3.75rem, 8vw, 7rem); }
+.section-head { max-width: 48rem; margin-bottom: clamp(1.75rem, 4vw, 3rem); }
+.section-head h2, .split h2, .contact h2 { font-size: clamp(2.1rem, 4.7vw, 3.75rem); letter-spacing: -.045em; line-height: 1.08; margin-block: .7rem 1rem; }
+.section-head p, .split p, .contact-copy { color: var(--muted); max-width: 38rem; }
+.work, .process, .terms { background: var(--surface); }
+.concepts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2.3vw, 2rem); }
+.concept { display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--line); background: var(--canvas); }
 .concept-preview {
-  position: relative;
-  height: 390px;
-  overflow: hidden;
-  background: #292721;
-  color: white;
+  display: grid; isolation: isolate; position: relative; align-items: end; overflow: hidden;
+  min-height: clamp(17rem, 31vw, 24rem); padding: clamp(1.125rem, 2.5vw, 2rem);
+  color: #fffaf1; background: var(--photo-base);
+}
+.restaurant-preview { --photo-base: #413329; --photo-focus: 54% 55%; --preview-accent: #f4d4a2; }
+.clinic-preview { --photo-base: #293a35; --photo-focus: 58% 45%; --preview-accent: #c9e9df; }
+.property-preview { --photo-base: #3b3833; --photo-focus: 55% 55%; --preview-accent: #ede0c9; }
+.concept-preview img, .concept-preview::after { position: absolute; inset: 0; width: 100%; height: 100%; }
+.concept-preview img { z-index: -2; object-fit: cover; object-position: var(--photo-focus); transition: transform .55s ease; }
+.concept-preview::after { content: ""; z-index: -1; background: linear-gradient(180deg, #15130e14 4%, #15130eaa 47%, #15130e 100%); }
+.preview-brand { color: var(--preview-accent); font-size: .8125rem; font-weight: 700; letter-spacing: .16em; }
+.preview-title { font: 400 clamp(1.85rem, 3vw, 2.8rem)/1.06 var(--serif); letter-spacing: -.035em; margin-block: .6rem .7rem; text-wrap: balance; overflow-wrap: break-word; }
+.preview-topic { font-size: .8125rem; letter-spacing: .06em; }
+.clinic-preview .preview-title { font-family: var(--sans); font-weight: 550; }
+.property-preview .preview-title { font-family: var(--sans); font-weight: 700; letter-spacing: -.055em; }
+
+@media (hover: hover) and (pointer: fine) {
+  .concept:hover img { transform: scale(1.045); }
 }
 
-.concept-preview img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  opacity: 0.72;
-  transition: transform 0.6s ease;
+.concept-info, .service, .term { padding: clamp(1.2rem, 2.4vw, 1.85rem); }
+.concept-info h3, .service h3, .term h3, .step h3 { font-size: clamp(1.3rem, 2.3vw, 1.65rem); line-height: 1.2; margin-bottom: .6rem; }
+.concept-info p, .service p, .step p, .term p { color: var(--muted); }
+.services, .terms-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.service, .term { border: 1px solid var(--line); }
+.service .number { margin-bottom: .9rem; }
+.steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; }
+.step { border-top: 1px solid var(--line); padding-top: 1rem; }
+.step-no { color: var(--gold); font: 400 1.875rem var(--serif); margin-bottom: .7rem; }
+.split, .contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2rem, 7vw, 6rem); align-items: start; }
+.principles { border-top: 1px solid var(--line); }
+.principle { display: flex; justify-content: space-between; gap: 1rem; padding-block: .9rem; border-bottom: 1px solid var(--line); }
+.principle span:last-child { color: var(--gold); }
+.contact-card { border: 1px solid var(--line); background: var(--surface); padding: clamp(1rem, 3vw, 2rem); }
+.field { margin-bottom: 1rem; }
+.field label { display: block; font-size: .9375rem; margin-bottom: .35rem; }
+.field :is(input, select, textarea) {
+  width: 100%; min-height: 2.875rem; padding: .7rem .75rem; background: var(--canvas); color: var(--ink);
+  border: 1px solid #777167; border-radius: 0; font: inherit;
+}
+.field textarea { min-height: 6rem; resize: vertical; }
+.field ::placeholder { color: #a9a297; }
+.contact-card .btn { display: none; width: 100%; }
+.js .contact-card .btn { display: inline-flex; }
+.form-note, .direct { color: var(--muted); margin-top: .8rem; }
+.form-note { font-size: .875rem; }
+.direct { margin-top: 1.5rem; }
+.direct a { color: var(--gold); text-decoration: underline; text-underline-offset: .2em; }
+footer { border-top: 1px solid var(--line); padding-block: 1.5rem 5.5rem; color: var(--muted); font-size: .875rem; }
+.footer-inner { display: flex; justify-content: space-between; gap: .5rem 1.5rem; flex-wrap: wrap; }
+.footer-brand { color: var(--ink); font-weight: 700; letter-spacing: .16em; }
+.whatsapp-float {
+  position: fixed; z-index: 2; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom));
+  padding: .75rem 1rem; border-radius: 2rem; color: #fff; background: #235e43; border: 1px solid #80a991;
+  font-size: .875rem; font-weight: 650; box-shadow: 0 .35rem 1.25rem #0005; transition: background-color .2s;
+}
+.whatsapp-float:hover { background: #2c7051; }
+body:has(:is(input, select, textarea):focus) .whatsapp-float { visibility: hidden; }
+
+@media (max-width: 60rem) {
+  .concepts, .services, .terms-grid, .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .concept:last-child { grid-column: 1 / -1; width: min(100%, 36rem); justify-self: center; }
+  .concept-preview { min-height: clamp(17rem, 40vw, 22rem); }
 }
 
-.concept-feature:hover .concept-preview img {
-  transform: scale(1.05);
+@media (max-width: 48rem) {
+  .nav { min-height: 4.25rem; }
+  .nav-cta { display: none; }
+  .js .menu { display: inline-flex; }
+  .js .menu[aria-expanded="false"] + .navlinks { display: none; }
+  .navlinks { flex-basis: 100%; flex-wrap: wrap; gap: .25rem 1rem; }
+  .navlinks a { display: flex; align-items: center; min-height: 2.75rem; }
+  .hero, .split, .contact-grid { grid-template-columns: minmax(0, 1fr); }
+  .concepts { grid-template-columns: minmax(0, 1fr); }
+  .concept:last-child { grid-column: auto; width: 100%; }
+  .visual { width: min(100%, 34rem); }
+  .screen-title { font-size: clamp(1.3rem, 5vw, 2.25rem); }
+  .trust-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-.preview-overlay {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-  padding: 28px;
-  background: linear-gradient(90deg, rgba(20,19,16,.65), rgba(20,19,16,.08));
+@media (max-width: 37.5rem) {
+  .concepts, .services, .terms-grid { grid-template-columns: minmax(0, 1fr); }
+  .concept:last-child { width: 100%; }
+  .concept-preview { min-height: clamp(17rem, 75vw, 23rem); }
 }
 
-.preview-overlay span {
-  font-size: 11px;
-  letter-spacing: 3px;
-  margin-bottom: 25px;
+@media (max-width: 25rem) {
+  .actions .btn { width: 100%; }
+  .steps { grid-template-columns: minmax(0, 1fr); }
 }
 
-.preview-overlay h3 {
-  font-family: var(--serif);
-  font-size: clamp(27px, 3vw, 39px);
-  line-height: 1.12;
-  font-weight: 400;
-  margin: 0 0 18px;
-  color: #fff;
-}
-
-.preview-overlay p {
-  font-size: 9px;
-  letter-spacing: 2px;
-  margin: 0 0 25px;
-  color: #eee6d9;
-}
-
-.preview-overlay small {
-  font-size: 9px;
-  letter-spacing: 1.5px;
-  border-bottom: 1px solid var(--gold);
-  padding-bottom: 7px;
-}
-
-.concept-info {
-  padding: 22px;
-}
-
-.concept-info h3 {
-  margin-bottom: 10px;
-}
-
-.concept-info p {
-  line-height: 1.7;
-}
-
-.concept-label {
-  display: inline-block;
-  margin-top: 12px;
-  color: var(--gold);
-  font-size: 9px;
-  letter-spacing: 1.5px;
-}
-
-@media(max-width:800px) {
-  .concept-showcase {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-
-  .concept-preview {
-    height: 360px;
-  }
-                   }
-@media(max-width:800px){
-.wrap{width:min(100% - 36px,620px)}
-header{height:70px}
-.menu{display:block}
-.navlinks{display:none;position:absolute;z-index:5;top:70px;left:0;right:0;background:var(--paper);padding:22px 24px 26px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}
-.navlinks.open{display:flex}
-.nav-cta{display:none}
-.hero{padding:60px 0 55px;grid-template-columns:1fr;gap:34px;min-height:auto}
-.hero h1{font-size:clamp(47px,12vw,66px)}
-.visual{max-width:520px;margin:0 auto;width:100%}
-.screen{min-height:280px}
-.screen-hero{margin-top:25px}
-.screen h3{font-size:25px}
-.screen-art{height:145px}
-.trust-inner{justify-content:flex-start;column-gap:24px;row-gap:12px}
-.trust-item{font-size:9px}
-section{padding:70px 0}
-.concepts{grid-template-columns:1fr;gap:15px}
-.concept-art{height:190px}
-.mini-site{height:155px}
-.services{grid-template-columns:1fr 1fr}
-.service{min-height:185px;padding:22px 18px}
-.steps{grid-template-columns:1fr 1fr;row-gap:30px}
-.split,.contact-grid{grid-template-columns:1fr;gap:32px}
-.terms-grid{grid-template-columns:1fr}
-.contact-card{padding:21px}
-}
-@media(max-width:430px){
-.wrap{width:calc(100% - 30px)}
-.hero{padding-top:49px}
-.hero h1{font-size:46px}
-.hero-copy{font-size:14px}
-.actions .btn{width:100%}
-.visual{padding-left:12px}
-.screen{padding:20px 15px;min-height:255px}
-.screen-hero{grid-template-columns:1fr .75fr;gap:8px}
-.screen h3{font-size:22px}
-.screen-art{height:125px}
-.float-note{left:-5px;padding:10px 13px}
-.services{grid-template-columns:1fr}
-.service{min-height:0}
-.service h3{margin-top:14px}
-.steps{grid-template-columns:1fr}
-.step{padding-top:13px}
-.step-no{font-size:28px}
-.section-head{margin-bottom:30px}
-}
-/* DESKTOP CONCEPT SPACING FIX */
-@media (min-width: 801px) {
-  .concept-showcase {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 36px;
-  }
-
-  .concept-showcase .concept-feature:nth-child(3) {
-    grid-column: 1 / -1;
-    width: min(100%, 700px);
-    justify-self: center;
-  }
-
-  .concept-preview {
-    height: 430px;
-  }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 </style>
 </head>
-<body>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
 <header>
 <div class="wrap nav">
-<a class="brand" href="#">WEB<span>/</span>WORKS</a>
-<button class="menu" id="menu" aria-label="Open navigation" aria-expanded="false">☰</button>
-<nav class="navlinks" id="navlinks">
+<a class="brand" href="#top" aria-label="WEB/WORKS Studio home">WEB<span>/</span>WORKS</a>
+<button class="menu" type="button" id="menu" aria-expanded="false" aria-controls="navlinks">Menu</button>
+<nav class="navlinks" id="navlinks" aria-label="Main navigation">
 <a href="#work">Selected concepts</a><a href="#services">Services</a><a href="#process">How it works</a><a href="#contact">Contact</a>
 </nav>
-<a class="nav-cta" href="#contact">LET'S TALK ↗</a>
+<a class="nav-cta" href="#contact">Let’s talk</a>
 </div>
 </header>
-<main>
+<main id="main" tabindex="-1">
 <div class="wrap hero">
 <div>
 <div class="eyebrow">Independent web design studio · Working worldwide</div>
 <h1>Your business deserves a <em>website that works.</em></h1>
 <p class="hero-copy">Thoughtful, modern websites that make it easier for people to understand what you do, trust your business and get in touch.</p>
-<div class="actions"><a class="btn" href="#contact">START A PROJECT ↗</a><a class="btn btn-light" href="#work">EXPLORE OUR APPROACH</a></div>
-<div class="micro">CLEAR COMMUNICATION · MOBILE-FIRST DESIGN · BUILT AROUND YOUR BUSINESS</div>
+<div class="actions"><a class="btn" href="#contact">Start a project</a><a class="btn btn-light" href="#work">Explore our approach</a></div>
 </div>
-<div class="visual">
-<div class="browser">
-<div class="browserbar"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
-<div class="screen">
-<div class="screen-top"><span>YOUR BRAND</span><span>ABOUT　 SERVICES　 CONTACT</span></div>
-<div class="screen-hero">
-<div><h3>A better first impression starts here.</h3><p>A considered online home for your business.</p><span class="screen-btn">DISCOVER MORE ↗</span></div>
-<div class="screen-art"></div>
-</div>
-<div class="screen-foot"><i></i><i></i><i></i></div>
-</div>
-</div>
-<div class="float-note"><strong>Made to feel right.</strong>Designed around your business.</div>
+<div class="visual" aria-hidden="true">
+  <div class="browser">
+    <div class="browserbar"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+    <div class="screen">
+      <div class="screen-top"><span>YOUR BRAND</span><span>ABOUT · SERVICES · CONTACT</span></div>
+      <div class="screen-hero">
+        <p class="screen-title">A better first impression starts here.</p>
+        <div class="screen-art"></div>
+      </div>
+    </div>
+  </div>
 </div>
 </div>
 <div class="trust"><div class="wrap trust-inner">
-<div class="trust-item"><b>✳</b> Thoughtful design</div>
-<div class="trust-item"><b>✳</b> Mobile-first</div>
-<div class="trust-item"><b>✳</b> Direct communication</div>
-<div class="trust-item"><b>✳</b> Worldwide projects</div>
+<div class="trust-item"><b aria-hidden="true">✳</b> Thoughtful design</div>
+<div class="trust-item"><b aria-hidden="true">✳</b> Mobile-first</div>
+<div class="trust-item"><b aria-hidden="true">✳</b> Direct communication</div>
+<div class="trust-item"><b aria-hidden="true">✳</b> Worldwide projects</div>
 </div></div>
-<section class="work" id="work">
-<div class="wrap">
-<div class="section-head">
-<div class="eyebrow">A few directions we can take</div>
-<h2 class="serif">Every business has a story. <em style="color:var(--gold)">Let's give it a home.</em></h2>
-<p>These are illustrative design concepts showing how a website can be tailored to different industries—not client projects or completed commissions.</p>
-</div>
-<div class="concepts concept-showcase">
+<section class="work" id="work" aria-labelledby="work-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Selected concepts</div>
+      <h2 id="work-title">Every business has a story. <em>Let’s give it a home.</em></h2>
+      <p>Three illustrative website concepts for different industries.</p>
+    </div>
+    <div class="concepts">
+      <article class="concept" aria-labelledby="hospitality-title">
+        <div class="concept-preview restaurant-preview">
+          <img src="assets/oliva-480.webp" srcset="assets/oliva-480.webp 480w, assets/oliva-960.webp 960w"
+            sizes="(max-width: 48rem) 92vw, (max-width: 60rem) 45vw, 400px"
+            width="480" height="480" loading="lazy" decoding="async" alt="">
+          <div>
+            <p class="preview-brand">OLIVA</p>
+            <p class="preview-title">A taste worth remembering.</p>
+            <p class="preview-topic">Italian dining · Beirut</p>
+          </div>
+        </div>
+        <div class="concept-info">
+          <h3 id="hospitality-title">Hospitality &amp; Restaurants</h3>
+          <p>A warm introduction to the dining room, with menus, opening hours and reservations easy to find.</p>
+        </div>
+      </article>
 
-  <article class="concept concept-feature">
-    <div class="concept-preview restaurant-preview">
-      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=85" alt="Restaurant dining experience">
-      <div class="preview-overlay">
-        <span>OLIVA</span>
-        <h3>A taste worth<br>remembering.</h3>
-        <p>ITALIAN DINING · BEIRUT</p>
-        <small>EXPLORE OUR MENU</small>
-      </div>
-    </div>
-    <div class="concept-info">
-      <h3>Hospitality & restaurants</h3>
-      <p>Atmosphere, menus and reservations presented through an elegant restaurant experience.</p>
-      <span class="concept-label">ILLUSTRATIVE CONCEPT</span>
-    </div>
-  </article>
+      <article class="concept" aria-labelledby="clinic-title">
+        <div class="concept-preview clinic-preview">
+          <img src="assets/atelier-480.webp" srcset="assets/atelier-480.webp 480w, assets/atelier-960.webp 960w"
+            sizes="(max-width: 48rem) 92vw, (max-width: 60rem) 45vw, 400px"
+            width="480" height="480" loading="lazy" decoding="async" alt="">
+          <div>
+            <p class="preview-brand">ATELIER HEALTH</p>
+            <p class="preview-title">Care with confidence.</p>
+            <p class="preview-topic">Modern dental care</p>
+          </div>
+        </div>
+        <div class="concept-info">
+          <h3 id="clinic-title">Clinics &amp; Professional Services</h3>
+          <p>A calm, clear layout for introducing practitioners, explaining treatments and guiding visitors to an appointment enquiry.</p>
+        </div>
+      </article>
 
-  <article class="concept concept-feature">
-    <div class="concept-preview clinic-preview">
-      <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=85" alt="Modern clinic interior">
-      <div class="preview-overlay">
-        <span>ATELIER HEALTH</span>
-        <h3>Care with<br>confidence.</h3>
-        <p>EXPERTISE · TRUST · WELLNESS</p>
-        <small>DISCOVER OUR SERVICES</small>
-      </div>
+      <article class="concept" aria-labelledby="property-title">
+        <div class="concept-preview property-preview">
+          <img src="assets/form-found-480.webp" srcset="assets/form-found-480.webp 480w, assets/form-found-960.webp 960w"
+            sizes="(max-width: 48rem) 92vw, (max-width: 60rem) 576px, 400px"
+            width="480" height="480" loading="lazy" decoding="async" alt="">
+          <div>
+            <p class="preview-brand">FORM / FOUND</p>
+            <p class="preview-title">Spaces that inspire.</p>
+            <p class="preview-topic">Architecture · Property</p>
+          </div>
+        </div>
+        <div class="concept-info">
+          <h3 id="property-title">Construction &amp; Property</h3>
+          <p>Project photography leads the way, with room for build details, development information and project enquiries.</p>
+        </div>
+      </article>
     </div>
-    <div class="concept-info">
-      <h3>Clinics & professional services</h3>
-      <p>A polished digital presence that communicates expertise, trust and easy appointment enquiries.</p>
-      <span class="concept-label">ILLUSTRATIVE CONCEPT</span>
-    </div>
-  </article>
-
-  <article class="concept concept-feature">
-    <div class="concept-preview property-preview">
-      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85" alt="Contemporary architectural property">
-      <div class="preview-overlay">
-        <span>FORM / FOUND</span>
-        <h3>Spaces that<br>inspire.</h3>
-        <p>ARCHITECTURE · PROPERTY</p>
-        <small>VIEW OUR PROJECTS</small>
-      </div>
-    </div>
-    <div class="concept-info">
-      <h3>Construction & property</h3>
-      <p>Projects, developments and property portfolios showcased with clarity and sophistication.</p>
-      <span class="concept-label">ILLUSTRATIVE CONCEPT</span>
-    </div>
-  </article>
-
-</div>
-<p class="disclaimer">Concept visuals are original examples for presentation purposes only.</p>
-</div>
+  </div>
 </section>
 <section id="services">
 <div class="wrap">
-<div class="section-head"><div class="eyebrow">What we can build</div><h2 class="serif">The right website for the next stage of your business.</h2><p>Focused on what your customers need to see and what your business needs to achieve.</p></div>
+<div class="section-head"><div class="eyebrow">What we can build</div><h2>The right website for the next stage of your business.</h2><p>Focused on what your customers need to see and what your business needs to achieve.</p></div>
 <div class="services">
-<div class="service"><div class="number">01 / PRESENCE</div><h3>Business websites</h3><p>A polished multi-section website explaining who you are, what you offer and how to reach you.</p></div>
-<div class="service"><div class="number">02 / CAMPAIGNS</div><h3>Landing pages</h3><p>A focused page for a service, promotion, launch or specific customer action.</p></div>
-<div class="service"><div class="number">03 / REFRESH</div><h3>Website redesign</h3><p>A more modern, clear and mobile-friendly experience for an existing business.</p></div>
-<div class="service"><div class="number">04 / PERSONAL</div><h3>Portfolio websites</h3><p>A professional space to present your work, experience and capabilities.</p></div>
-<div class="service"><div class="number">05 / CONNECTION</div><h3>Contact & maps</h3><p>WhatsApp, enquiry links, location maps and useful contact details in the right places.</p></div>
-<div class="service"><div class="number">06 / REACH</div><h3>Multilingual options</h3><p>Structure and content options for businesses serving customers in more than one language.</p></div>
+<div class="service"><div class="number eyebrow">01 / PRESENCE</div><h3>Business websites</h3><p>A polished multi-section website explaining who you are, what you offer and how to reach you.</p></div>
+<div class="service"><div class="number eyebrow">02 / CAMPAIGNS</div><h3>Landing pages</h3><p>A focused page for a service, promotion, launch or specific customer action.</p></div>
+<div class="service"><div class="number eyebrow">03 / REFRESH</div><h3>Website redesign</h3><p>A more modern, clear and mobile-friendly experience for an existing business.</p></div>
+<div class="service"><div class="number eyebrow">04 / PERSONAL</div><h3>Portfolio websites</h3><p>A professional space to present your work, experience and capabilities.</p></div>
+<div class="service"><div class="number eyebrow">05 / CONNECTION</div><h3>Contact & maps</h3><p>WhatsApp, enquiry links, location maps and useful contact details in the right places.</p></div>
+<div class="service"><div class="number eyebrow">06 / REACH</div><h3>Multilingual options</h3><p>Structure and content options for businesses serving customers in more than one language.</p></div>
 </div>
 </div>
 </section>
 <section class="process" id="process">
 <div class="wrap">
-<div class="section-head"><div class="eyebrow">A straightforward process</div><h2 class="serif">Good work. No guesswork.</h2><p>You know what is happening, what it costs and what comes next.</p></div>
+<div class="section-head"><div class="eyebrow">A straightforward process</div><h2>Good work. No guesswork.</h2><p>You know what is happening, what it costs and what comes next.</p></div>
 <div class="steps">
 <div class="step"><div class="step-no">01</div><h3>We listen</h3><p>Tell us about your business, your customers and what you need the website to do.</p></div>
 <div class="step"><div class="step-no">02</div><h3>We plan</h3><p>You receive a clear scope, proposed timeline and price before work begins.</p></div>
@@ -452,7 +320,7 @@ section{padding:70px 0}
 </section>
 <section class="terms">
 <div class="wrap">
-<div class="section-head"><div class="eyebrow">Straightforward from day one</div><h2 class="serif">Clear terms. No surprises.</h2><p>Every project receives a written scope and quote before work begins.</p></div>
+<div class="section-head"><div class="eyebrow">Straightforward from day one</div><h2>Clear terms. No surprises.</h2><p>Every project receives a written scope and quote before work begins.</p></div>
 <div class="terms-grid">
 <div class="term"><h3>50% to begin</h3><p>A 50% deposit reserves your project and starts the work. The remaining balance is due before final launch and handover.</p></div>
 <div class="term"><h3>Your domain, yours</h3><p>You own your domain and pay its registration and renewal directly. We can guide you through the setup.</p></div>
@@ -466,16 +334,17 @@ section{padding:70px 0}
 <div class="eyebrow">Have a project in mind?</div>
 <h2>Let's make your next move online.</h2>
 <p class="contact-copy">Tell us a little about your business and what you have in mind. We'll get back to you to discuss the next step.</p>
-<div class="direct">Prefer WhatsApp? <a href="https://wa.me/9613409717" target="_blank" rel="noopener">Message WebWorks directly ↗</a></div>
+<div class="direct">Prefer WhatsApp? <a href="https://wa.me/9613409717" target="_blank" rel="noopener">Message WebWorks directly</a></div>
 </div>
-<form class="contact-card" id="quoteForm">
-<div class="field"><label for="name">Your name</label><input id="name" name="name" required placeholder="Name"></div>
-<div class="field"><label for="business">Business name</label><input id="business" name="business" placeholder="Your business"></div>
-<div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com"></div>
+<form class="contact-card" id="quoteForm" aria-describedby="form-note">
+<div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required placeholder="Name"></div>
+<div class="field"><label for="business">Business name</label><input id="business" name="business" autocomplete="organization" placeholder="Your business"></div>
+<div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com"></div>
 <div class="field"><label for="type">What do you need?</label><select id="type" name="type"><option>Business website</option><option>Landing page</option><option>Website redesign</option><option>Portfolio website</option><option>Not sure yet</option></select></div>
 <div class="field"><label for="details">Tell us about your project</label><textarea id="details" name="details" placeholder="A few details about your goals..."></textarea></div>
-<button class="btn" type="submit">SEND PROJECT ENQUIRY ↗</button>
-<p class="form-note">This opens WhatsApp with your message ready for you to review and send. Your details are not submitted to a website database.</p>
+<button class="btn" type="submit">Send project enquiry</button>
+<p class="form-note" id="form-note">Review and send your enquiry in WhatsApp.</p>
+<noscript><p class="form-note">Use the direct WhatsApp link to send an enquiry with JavaScript disabled.</p></noscript>
 </form>
 </div>
 </section>
@@ -487,35 +356,58 @@ section{padding:70px 0}
 href="https://wa.me/9613409717"
 target="_blank"
 rel="noopener">
-WHATSAPP US ↗
+WhatsApp us
 </a>
 
 <script>
-const menu=document.getElementById('menu');
-const links=document.getElementById('navlinks');
-menu.addEventListener('click',()=>{
-const open=links.classList.toggle('open');
-menu.setAttribute('aria-expanded',String(open));
-menu.textContent=open?'×':'☰';
+const menu = document.getElementById('menu');
+const links = document.getElementById('navlinks');
+const mobileNav = window.matchMedia('(max-width: 48rem)');
+
+function setMenuOpen(open) {
+  menu.setAttribute('aria-expanded', String(open));
+}
+
+menu.addEventListener('click', () => {
+  setMenuOpen(menu.getAttribute('aria-expanded') === 'false');
 });
-links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
-links.classList.remove('open');
-menu.setAttribute('aria-expanded','false');
-menu.textContent='☰';
-}));
-document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('quoteForm').addEventListener('submit',e=>{
-e.preventDefault();
-const d=new FormData(e.currentTarget);
-const msg=[
-'Hello WebWorks, I would like to discuss a website project.',
-'Name: '+d.get('name'),
-'Business: '+(d.get('business')||'Not provided'),
-'Email: '+(d.get('email')||'Not provided'),
-'Project: '+d.get('type'),
-'Details: '+(d.get('details')||'Not provided')
-].join('\n');
-window.open('https://wa.me/9613409717?text='+encodeURIComponent(msg),'_blank');
+
+links.addEventListener('click', (event) => {
+  const link = event.target.closest('a');
+  if (!mobileNav.matches || !link) return;
+
+  setMenuOpen(false);
+  const section = document.querySelector(link.hash);
+  section.setAttribute('tabindex', '-1');
+  section.focus({ preventScroll: true });
+});
+
+menu.closest('header').addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape' || menu.getAttribute('aria-expanded') !== 'true') return;
+
+  setMenuOpen(false);
+  menu.focus();
+});
+
+mobileNav.addEventListener('change', () => setMenuOpen(false));
+
+document.getElementById('year').textContent = new Date().getFullYear();
+document.getElementById('quoteForm').addEventListener('submit', (event) => {
+  event.preventDefault();
+
+  const data = new FormData(event.currentTarget);
+  const message = [
+    'Hello WebWorks, I would like to discuss a website project.',
+    'Name: ' + data.get('name'),
+    'Business: ' + (data.get('business') || 'Not provided'),
+    'Email: ' + (data.get('email') || 'Not provided'),
+    'Project: ' + data.get('type'),
+    'Details: ' + (data.get('details') || 'Not provided')
+  ].join('\n');
+
+  const whatsapp = new URL(document.querySelector('.direct a').href);
+  whatsapp.searchParams.set('text', message);
+  window.open(whatsapp.href, '_blank', 'noopener,noreferrer');
 });
 </script>
 </body>
