@@ -54,34 +54,42 @@ header { border-bottom: 1px solid var(--line); }
   transition: background-color .2s, border-color .2s, color .2s;
 }
 .nav-cta:hover, .btn:hover { background: #efd3a9; border-color: #efd3a9; }
-.menu, .btn-light, .nav-cta { color: var(--ink); border-color: var(--line); background: transparent; }
-.menu:hover, .btn-light:hover, .nav-cta:hover { color: var(--ink); border-color: var(--gold); background: var(--raised); }
+.menu, .nav-cta { color: var(--ink); border-color: var(--line); background: transparent; }
+.menu:hover, .nav-cta:hover { color: var(--ink); border-color: var(--gold); background: var(--raised); }
 .menu { display: none; }
 
 .hero { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; padding-block: clamp(4rem, 9vw, 8rem); }
 .hero h1 { font-size: clamp(2.65rem, 5.6vw, 5rem); line-height: 1.03; letter-spacing: -.055em; margin-block: 1.125rem 1.5rem; }
 .hero-copy { max-width: 31rem; color: var(--muted); font-size: 1.0625rem; margin-bottom: 1.75rem; }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; }
-.visual { min-width: 0; padding: clamp(.65rem, 2vw, 1.2rem); background: var(--surface); border: 1px solid var(--line); }
-.browser { border: 1px solid #59554d; box-shadow: 0 1.25rem 3rem #0004; }
-.browserbar { display: flex; align-items: center; gap: .4rem; min-height: 2rem; padding-inline: .75rem; background: var(--raised); }
-.dot { inline-size: .375rem; block-size: .375rem; border-radius: 50%; background: #968978; }
-.screen { padding: clamp(.9rem, 2.5vw, 1.75rem); color: #2c2720; background: #e6d9c4; }
-.screen-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem; padding-bottom: .75rem; border-bottom: 1px solid #2c27204d; font-size: .6875rem; letter-spacing: .12em; font-weight: 750; }
-.screen-hero { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(.6rem, 2vw, 1.5rem); align-items: center; margin-block: 1.35rem .75rem; }
-.screen-title { font: 400 clamp(1.25rem, 3vw, 2.35rem)/1.07 var(--serif); letter-spacing: -.045em; }
-.screen-art { min-height: 7.5rem; aspect-ratio: 4 / 5; background: radial-gradient(ellipse at 73% 37%, #e1bc87 0 19%, transparent 19.5%), linear-gradient(150deg, #7d684c 5%, #9a704a 52%, #45372a 100%); border-radius: 48% 48% 0 0; }
-
-.trust { border-block: 1px solid var(--line); padding-block: 1.125rem; }
-.trust-inner { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .85rem 1rem; }
-.trust-item { color: var(--muted); font-size: .875rem; }
-.trust-item b { color: var(--gold); margin-right: .35rem; }
+.hero-link {
+  display: inline-flex; align-items: center; min-height: 2.875rem; padding-inline: .3rem;
+  color: var(--ink); font-size: .9375rem; text-decoration: underline; text-underline-offset: .25em;
+}
+.hero-link:hover { color: var(--gold); }
+.hero-feature { min-width: 0; margin: 0; }
+.hero-feature img {
+  display: block; width: 100%; height: auto; aspect-ratio: 4 / 3;
+  object-fit: cover; object-position: center 57%; background: #413329;
+}
+.hero-feature figcaption { color: var(--muted); font-size: .9375rem; margin-top: .65rem; }
 
 section { padding-block: clamp(3.75rem, 8vw, 7rem); }
 .section-head { max-width: 48rem; margin-bottom: clamp(1.75rem, 4vw, 3rem); }
 .section-head h2, .split h2, .contact h2 { font-size: clamp(2.1rem, 4.7vw, 3.75rem); letter-spacing: -.045em; line-height: 1.08; margin-block: .7rem 1rem; }
 .section-head p, .split p, .contact-copy { color: var(--muted); max-width: 38rem; }
-.work, .process, .terms { background: var(--surface); }
+main > section:not(.contact) {
+  color-scheme: light;
+  --canvas: #fffaf2;
+  --surface: #f1e8db;
+  --ink: #28241e;
+  --muted: #575046;
+  --gold: #79552d;
+  --line: #d9cdbd;
+  color: var(--ink);
+  background: var(--canvas);
+}
+main > section:is(.work, .process, .terms) { background: var(--surface); }
 .concepts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2.3vw, 2rem); }
 .concept { display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--line); background: var(--canvas); }
 .concept-preview {
@@ -160,9 +168,7 @@ body:has(:is(input, select, textarea):focus) .whatsapp-float { visibility: hidde
   .hero, .split, .contact-grid { grid-template-columns: minmax(0, 1fr); }
   .concepts { grid-template-columns: minmax(0, 1fr); }
   .concept:last-child { grid-column: auto; width: 100%; }
-  .visual { width: min(100%, 34rem); }
-  .screen-title { font-size: clamp(1.3rem, 5vw, 2.25rem); }
-  .trust-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero-feature { width: min(100%, 36rem); }
 }
 
 @media (max-width: 37.5rem) {
@@ -197,30 +203,18 @@ body:has(:is(input, select, textarea):focus) .whatsapp-float { visibility: hidde
 <main id="main" tabindex="-1">
 <div class="wrap hero">
 <div>
-<div class="eyebrow">Independent web design studio · Working worldwide</div>
+<div class="eyebrow">Independent web design studio</div>
 <h1>Your business deserves a <em>website that works.</em></h1>
-<p class="hero-copy">Thoughtful, modern websites that make it easier for people to understand what you do, trust your business and get in touch.</p>
-<div class="actions"><a class="btn" href="#contact">Start a project</a><a class="btn btn-light" href="#work">Explore our approach</a></div>
+<p class="hero-copy">Thoughtful websites that help people understand your business and get in touch.</p>
+<div class="actions"><a class="btn" href="#contact">Start a project</a><a class="hero-link" href="#work">View concepts</a></div>
 </div>
-<div class="visual" aria-hidden="true">
-  <div class="browser">
-    <div class="browserbar"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
-    <div class="screen">
-      <div class="screen-top"><span>YOUR BRAND</span><span>ABOUT · SERVICES · CONTACT</span></div>
-      <div class="screen-hero">
-        <p class="screen-title">A better first impression starts here.</p>
-        <div class="screen-art"></div>
-      </div>
-    </div>
-  </div>
+<figure class="hero-feature">
+  <img src="assets/oliva-480.webp" srcset="assets/oliva-480.webp 480w, assets/oliva-960.webp 960w"
+    sizes="(max-width: 39rem) 92vw, (max-width: 48rem) 576px, (max-width: 83rem) 42vw, 540px"
+    width="480" height="480" fetchpriority="high" alt="A plated dish and wine glasses on a restaurant table">
+  <figcaption>Oliva · Restaurant website concept</figcaption>
+</figure>
 </div>
-</div>
-<div class="trust"><div class="wrap trust-inner">
-<div class="trust-item"><b aria-hidden="true">✳</b> Thoughtful design</div>
-<div class="trust-item"><b aria-hidden="true">✳</b> Mobile-first</div>
-<div class="trust-item"><b aria-hidden="true">✳</b> Direct communication</div>
-<div class="trust-item"><b aria-hidden="true">✳</b> Worldwide projects</div>
-</div></div>
 <section class="work" id="work" aria-labelledby="work-title">
   <div class="wrap">
     <div class="section-head">
